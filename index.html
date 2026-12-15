@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EV ChargeFinder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon">⚡</span> EV ChargeFinder</a>
+    <nav><a href="#stations">Find Chargers</a><a href="#how-it-works">How it works</a></nav>
+    <button class="location-btn" id="locateBtn">◎ Use my location</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">CHARGE SMART. TRAVEL FAR.</p>
+        <h1>Find your next<br><span>charge point.</span></h1>
+        <p class="hero-text">Discover nearby EV charging stations, check connector types and estimated costs, and plan your next stop with confidence.</p>
+        <a class="primary-link" href="#stations">Explore stations <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-label="Electric vehicle charging illustration">
+        <div class="sun"></div>
+        <div class="charging-card">
+          <div class="bolt">ϟ</div>
+          <div class="charging-line"></div>
+          <div class="charging-base"></div>
+          <div class="mini-label">READY TO CHARGE</div>
+        </div>
+        <div class="floating-tag">● Clean energy, smarter journeys</div>
+      </div>
+    </section>
+
+    <section class="search-panel" id="stations">
+      <div>
+        <p class="eyebrow">STATION FINDER</p>
+        <h2>Find a charger near you</h2>
+        <p class="muted">Search by area or use your current location.</p>
+      </div>
+      <form id="searchForm" class="search-form">
+        <label class="sr-only" for="areaInput">Enter location</label>
+        <input id="areaInput" type="search" placeholder="Enter city or area (e.g. Bengaluru)" value="Bengaluru">
+        <button type="submit">Search stations</button>
+      </form>
+    </section>
+
+    <section class="results-heading">
+      <div><p class="eyebrow">AVAILABLE OPTIONS</p><h2>Charging stations</h2></div>
+      <span id="resultCount" class="count-pill">3 stations</span>
+    </section>
+    <div class="filter-row">
+      <label for="connectorFilter">Connector type</label>
+      <select id="connectorFilter">
+        <option value="all">All connectors</option>
+        <option value="CCS2">CCS2</option>
+        <option value="Type 2">Type 2</option>
+        <option value="Bharat AC">Bharat AC</option>
+      </select>
+      <label class="available-filter"><input type="checkbox" id="availableOnly"> Available now</label>
+    </div>
+
+    <section class="station-grid" id="stationList" aria-live="polite"></section>
+
+    <section class="how" id="how-it-works">
+      <p class="eyebrow">SIMPLE AND CONVENIENT</p>
+      <h2>How the system works</h2>
+      <div class="steps">
+        <article><span>01</span><h3>Share location</h3><p>Enter an area or allow location access to find charging options nearby.</p></article>
+        <article><span>02</span><h3>Compare stations</h3><p>Review connector types, availability and estimated charging prices.</p></article>
+        <article><span>03</span><h3>Plan your stop</h3><p>Choose a station and open directions in your map application.</p></article>
+      </div>
+    </section>
+    <p class="disclaimer">Prototype demonstration: station information and availability are sample data, not live charger feeds. Costs are illustrative estimates.</p>
+  </main>
+  <footer>© 2026 EV ChargeFinder · Smart EV Charging Accessibility Prototype</footer>
+  <script src="script.js"></script>
+</body>
+</html>
